@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N ci5_t2_sweep
+#PBS -q cpu_std
+#PBS -l select=1:ncpus=8:mem=32gb
+#PBS -l walltime=08:00:00
+#PBS -j oe
+#PBS -o /lustre/scratch/1049/AID/hydrology/ci5/logs/t2_noise_sweep.log
+# CI5 revision T2/T7: synthetic noise sweep, Stage 1 and Stage 1+2 (CPU).
+export OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8
+cd /lustre/projects/1049/AID/ci5-insar-mcmc-swin
+/lustre/projects/1049/conda/envs/ai-factory/bin/python ci5_revision/t2_noise_sweep.py

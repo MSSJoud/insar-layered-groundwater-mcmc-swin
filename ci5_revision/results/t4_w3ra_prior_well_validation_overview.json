@@ -1,0 +1,26 @@
+{
+  "n_station_series_evaluated": 84,
+  "tolerance_days": 14,
+  "min_matches": 5,
+  "lag_days_tested": [
+    -90,
+    -60,
+    -30,
+    -14,
+    0,
+    14,
+    30,
+    60,
+    90
+  ],
+  "top_10_mean_corr": 0.873112667173972,
+  "median_corr": 0.5311208813926416,
+  "n_positive_corr": 83,
+  "n_corr_ge_0_3": 73,
+  "n_corr_ge_0_5": 45,
+  "n_best_groundwater": 28,
+  "n_best_shallowload": 28,
+  "n_best_deepload": 28,
+  "n_trusted_gwb_groups": 2,
+  "n_trusted_stations": null
+}

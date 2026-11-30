@@ -1,0 +1,49 @@
+{
+  "note": "approximate T3-D on saved best-lag matched pairs; see docstring",
+  "posterior": [
+    {
+      "min_points": 3,
+      "n": 80,
+      "median_r_raw_same_series": 0.703,
+      "median_r_deseason": 0.667,
+      "n_ge_0.6": 45
+    },
+    {
+      "min_points": 12,
+      "n": 42,
+      "median_r_raw_same_series": 0.614,
+      "median_r_deseason": 0.641,
+      "n_ge_0.6": 22
+    },
+    {
+      "min_points": 24,
+      "n": 14,
+      "median_r_raw_same_series": 0.426,
+      "median_r_deseason": 0.193,
+      "n_ge_0.6": 2
+    }
+  ],
+  "w3ra_prior": [
+    {
+      "min_points": 3,
+      "n": 79,
+      "median_r_raw_same_series": 0.51,
+      "median_r_deseason": 0.476,
+      "n_ge_0.6": 25
+    },
+    {
+      "min_points": 12,
+      "n": 38,
+      "median_r_raw_same_series": 0.439,
+      "median_r_deseason": 0.398,
+      "n_ge_0.6": 8
+    },
+    {
+      "min_points": 24,
+      "n": 14,
+      "median_r_raw_same_series": 0.321,
+      "median_r_deseason": 0.085,
+      "n_ge_0.6": 1
+    }
+  ]
+}

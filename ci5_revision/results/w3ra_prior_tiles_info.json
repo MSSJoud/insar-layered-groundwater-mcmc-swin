@@ -1,0 +1,82 @@
+{
+  "what": "W3RA prior (theta=1) tile-mean grouped anomalies, npz layout of the submitted tiled Kalman results",
+  "n_times": 362,
+  "time_start": "2017-01-04",
+  "time_end": "2024-08-01",
+  "grid": {
+    "h": 22,
+    "w": 24
+  },
+  "tile_y_starts": [
+    0,
+    8,
+    14
+  ],
+  "tile_x_starts": [
+    0,
+    8,
+    16
+  ],
+  "lat_tiles": [
+    [
+      45.54999923706055,
+      45.54999923706055,
+      45.54999923706055
+    ],
+    [
+      44.75,
+      44.75,
+      44.75
+    ],
+    [
+      44.150001525878906,
+      44.150001525878906,
+      44.150001525878906
+    ]
+  ],
+  "lon_tiles": [
+    [
+      10.550000190734863,
+      11.350000381469727,
+      12.149999618530273
+    ],
+    [
+      10.550000190734863,
+      11.350000381469727,
+      12.149999618530273
+    ],
+    [
+      10.550000190734863,
+      11.350000381469727,
+      12.149999618530273
+    ]
+  ],
+  "checks": {
+    "regional_ShallowLoad": {
+      "n_compared": 362,
+      "max_abs_diff": 7.105427357601002e-15,
+      "rel_max_diff": 1.9405785914038245e-16,
+      "corr": 1.0
+    },
+    "regional_DeepLoad": {
+      "n_compared": 362,
+      "max_abs_diff": 2.1316282072803006e-14,
+      "rel_max_diff": 4.390901149122443e-16,
+      "corr": 1.0
+    },
+    "regional_Groundwater": {
+      "n_compared": 359,
+      "max_abs_diff": 1.4637180356658064e-12,
+      "rel_max_diff": 1.7563747567063978e-14,
+      "corr": 0.9999999999999998
+    },
+    "station_series": {
+      "n_files": 83,
+      "skipped_stale": [
+        "BOK3-00_manual.csv"
+      ],
+      "max_idw_weight_diff": 4.373755218001207e-06,
+      "max_tile_centre_diff_deg": 1.7763568394002505e-15
+    }
+  }
+}

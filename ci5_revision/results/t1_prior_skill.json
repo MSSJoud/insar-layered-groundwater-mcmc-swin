@@ -1,0 +1,54 @@
+{
+  "n_times": 362,
+  "streams": {
+    "insar": {
+      "n": 362,
+      "prior_r2": -259.94,
+      "post_r2": 0.971,
+      "prior_corr": 0.197,
+      "post_corr": 0.985,
+      "post_r2_in_submitted_summary": 0.971,
+      "prior_std_over_obs_std": 16.32
+    },
+    "grace": {
+      "n": 362,
+      "prior_r2": 0.205,
+      "post_r2": 0.487,
+      "prior_corr": 0.523,
+      "post_corr": 0.705,
+      "post_r2_in_submitted_summary": 0.487,
+      "prior_std_over_obs_std": 0.79
+    },
+    "smap": {
+      "n": 254,
+      "prior_r2": 0.431,
+      "post_r2": 0.618,
+      "prior_corr": 0.657,
+      "post_corr": 0.807,
+      "post_r2_in_submitted_summary": 0.618,
+      "prior_std_over_obs_std": 0.65
+    }
+  },
+  "tiled_insar": {
+    "post_r2_submitted": 0.905,
+    "prior_r2": null,
+    "why_missing": "tile-level InSAR series lost with Strato VM"
+  },
+  "c_S_regional": 0.003342451787190187,
+  "obs_scales": {
+    "insar_scale": 0.00038055003249488326,
+    "grace_scale": 64.61688697178896,
+    "smap_scale": 0.06153618649299435,
+    "smap_slope": 0.003342451787190187
+  },
+  "filter_config": {
+    "state_persistence": 0.98,
+    "q_scale": 0.02,
+    "p0_scale": 0.25,
+    "theta0": 1.0,
+    "r_insar": 0.15,
+    "r_grace": 0.25,
+    "r_smap": 0.3,
+    "grace_unit_scale": 10.0
+  }
+}

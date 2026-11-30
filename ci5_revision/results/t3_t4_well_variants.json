@@ -1,0 +1,145 @@
+{
+  "n_posterior_series": 83,
+  "n_prior_series_total": 84,
+  "prior_series_not_in_posterior_set": [
+    {
+      "station_code": "BOK3-00",
+      "measurement_type": "manual",
+      "n_matches": 5
+    }
+  ],
+  "n_posterior_series_missing_in_prior": 0,
+  "variants": {
+    "A_best_state_best_lag": {
+      "posterior": {
+        "n": 83,
+        "median": 0.704,
+        "n_ge_0.5": 62,
+        "n_ge_0.6": 57,
+        "n_ge_0.7": 44
+      },
+      "w3ra_prior": {
+        "n": 83,
+        "median": 0.529,
+        "n_ge_0.5": 44,
+        "n_ge_0.6": 31,
+        "n_ge_0.7": 18
+      },
+      "paired_post_minus_prior": {
+        "n": 83,
+        "median_diff": 0.064,
+        "n_post_better": 56,
+        "n_prior_better": 27,
+        "sign_test_p_two_sided": 0.0019
+      }
+    },
+    "B_groundwater_best_lag": {
+      "posterior": {
+        "n": 83,
+        "median": 0.671,
+        "n_ge_0.5": 54,
+        "n_ge_0.6": 49,
+        "n_ge_0.7": 38
+      },
+      "w3ra_prior": {
+        "n": 83,
+        "median": 0.445,
+        "n_ge_0.5": 36,
+        "n_ge_0.6": 23,
+        "n_ge_0.7": 10
+      },
+      "paired_post_minus_prior": {
+        "n": 83,
+        "median_diff": 0.096,
+        "n_post_better": 53,
+        "n_prior_better": 30,
+        "sign_test_p_two_sided": 0.0152
+      }
+    },
+    "C_groundwater_lag0": {
+      "posterior": {
+        "n": 83,
+        "median": 0.47,
+        "n_ge_0.5": 37,
+        "n_ge_0.6": 26,
+        "n_ge_0.7": 16
+      },
+      "w3ra_prior": {
+        "n": 83,
+        "median": 0.246,
+        "n_ge_0.5": 13,
+        "n_ge_0.6": 5,
+        "n_ge_0.7": 3
+      },
+      "paired_post_minus_prior": {
+        "n": 83,
+        "median_diff": 0.198,
+        "n_post_better": 50,
+        "n_prior_better": 33,
+        "sign_test_p_two_sided": 0.0784
+      }
+    }
+  },
+  "by_depth_A": {
+    "deep": {
+      "posterior": {
+        "n": 41,
+        "median": 0.617,
+        "n_ge_0.5": 25,
+        "n_ge_0.6": 22,
+        "n_ge_0.7": 18
+      },
+      "w3ra_prior": {
+        "n": 41,
+        "median": 0.487,
+        "n_ge_0.5": 19,
+        "n_ge_0.6": 13,
+        "n_ge_0.7": 10
+      }
+    },
+    "intermediate": {
+      "posterior": {
+        "n": 28,
+        "median": 0.731,
+        "n_ge_0.5": 23,
+        "n_ge_0.6": 21,
+        "n_ge_0.7": 15
+      },
+      "w3ra_prior": {
+        "n": 28,
+        "median": 0.565,
+        "n_ge_0.5": 17,
+        "n_ge_0.6": 12,
+        "n_ge_0.7": 6
+      }
+    },
+    "shallow": {
+      "posterior": {
+        "n": 14,
+        "median": 0.767,
+        "n_ge_0.5": 14,
+        "n_ge_0.6": 14,
+        "n_ge_0.7": 11
+      },
+      "w3ra_prior": {
+        "n": 14,
+        "median": 0.55,
+        "n_ge_0.5": 8,
+        "n_ge_0.6": 6,
+        "n_ge_0.7": 2
+      }
+    }
+  },
+  "best_state_counts": {
+    "posterior": {
+      "groundwater": 42,
+      "shallowload": 25,
+      "deepload": 16
+    },
+    "w3ra_prior": {
+      "shallowload": 28,
+      "deepload": 28,
+      "groundwater": 27
+    }
+  }
+}

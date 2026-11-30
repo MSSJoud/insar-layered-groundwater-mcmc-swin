@@ -15,6 +15,7 @@ the submitted functions with a different input.
 | T1 | `t1_prior_skill.py` | Prior (theta = 1) vs posterior R2 for regional InSAR, GRACE, SMAP from the saved regional Kalman series |
 | T2, T7 | `t2_noise_sweep.py` (+ `pbs/t2_noise_sweep.pbs`) | Synthetic noise sweep, Stage 1 and Stage 1+2, with the submitted noise and with signal-relative noise; adds a theta = 1 baseline and theta R2 |
 | T2 | `t2_noise_size.py` | Size of the submitted synthetic noise compared with the clean signal |
+| T2 | `t2_rprior_diagnostic.py` | Stage 1 rerun with the MCMC noise prior scaled to the data (diagnostic only) |
 | T4 | `t4_build_w3ra_prior_tiles.py` | Rebuilds the W3RA prior tile field (same grid, dates, anomaly and tiles as the submitted run; self-checks against surviving files) in the npz layout that `scripts/validate_groundwater_against_wells.py` reads |
 | T3, T4, T5 | `t3_t4_well_variants.py` | Well variants A/B/C and threshold counts, posterior vs W3RA prior on the same 83 series, paired sign test |
 | T3-D | `t3d_deseasonalized_approx.py` | Approximate deseasonalized well correlation from the saved best-lag matched pairs |

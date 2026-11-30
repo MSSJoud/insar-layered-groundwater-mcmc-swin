@@ -1,0 +1,390 @@
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8553 (res=5.0037, state=0.8516, phys=0.0000) | val=5.6862
+[epoch 02] train=5.7441 (res=4.9102, state=0.8338, phys=0.0000) | val=5.6539
+[epoch 03] train=5.6306 (res=4.8150, state=0.8156, phys=0.0000) | val=5.6127
+[epoch 04] train=5.4809 (res=4.6897, state=0.7911, phys=0.0000) | val=5.5524
+[epoch 05] train=5.3106 (res=4.5472, state=0.7633, phys=0.0000) | val=5.4844
+[epoch 06] train=5.1196 (res=4.3878, state=0.7318, phys=0.0000) | val=5.4157
+[epoch 07] train=4.9349 (res=4.2335, state=0.7014, phys=0.0000) | val=5.3644
+[epoch 08] train=4.7524 (res=4.0816, state=0.6707, phys=0.0000) | val=5.2670
+[epoch 09] train=4.5476 (res=3.9111, state=0.6364, phys=0.0000) | val=5.2274
+[epoch 10] train=4.3769 (res=3.7689, state=0.6080, phys=0.0000) | val=5.2054
+[epoch 11] train=4.1852 (res=3.6087, state=0.5765, phys=0.0000) | val=5.2274
+[epoch 12] train=4.0242 (res=3.4737, state=0.5505, phys=0.0000) | val=5.2531
+[epoch 13] train=3.8505 (res=3.3277, state=0.5228, phys=0.0000) | val=5.2624
+[epoch 14] train=3.6772 (res=3.1819, state=0.4951, phys=0.0000) | val=5.2322
+[epoch 15] train=3.5283 (res=3.0569, state=0.4713, phys=0.0000) | val=5.2551
+Early stopping at epoch 15.
+{"mode": "paper", "noise_scale": 0.0, "noise_std_over_signal_std": 0.0, "stage1_full_period": {"Sg_r2": 0.9809460639953613, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795479774475098, "theta_r2_Sg": -1.1751599311828613, "theta_r2_mean5": -1.3761675357818604, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.2}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.953975260257721, "Load_r2": 0.9803882241249084}, "stage12": {"Sg_r2": 0.9542676210403442, "Load_r2": 0.9825234413146973}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 90.4}}
+[iter 001/40] kept=0 r=7.273e-04
+[iter 010/40] kept=0 r=7.324e-04
+[iter 020/40] kept=5 r=7.067e-04
+[iter 030/40] kept=15 r=6.992e-04
+[iter 040/40] kept=25 r=6.748e-04
+[iter 001/40] kept=0 r=7.273e-04
+[iter 010/40] kept=0 r=7.324e-04
+[iter 020/40] kept=5 r=7.067e-04
+[iter 030/40] kept=15 r=6.992e-04
+[iter 040/40] kept=25 r=6.748e-04
+[epoch 01] train=5.8609 (res=5.0089, state=0.8520, phys=0.0001) | val=5.6853
+[epoch 02] train=5.7528 (res=4.9180, state=0.8348, phys=0.0001) | val=5.6544
+[epoch 03] train=5.6434 (res=4.8262, state=0.8172, phys=0.0001) | val=5.6177
+[epoch 04] train=5.4979 (res=4.7046, state=0.7933, phys=0.0001) | val=5.5615
+[epoch 05] train=5.3309 (res=4.5650, state=0.7658, phys=0.0001) | val=5.4985
+[epoch 06] train=5.1444 (res=4.4094, state=0.7349, phys=0.0001) | val=5.4369
+[epoch 07] train=4.9704 (res=4.2641, state=0.7063, phys=0.0001) | val=5.4031
+[epoch 08] train=4.8030 (res=4.1245, state=0.6784, phys=0.0001) | val=5.3109
+[epoch 09] train=4.6150 (res=3.9679, state=0.6470, phys=0.0001) | val=5.2623
+[epoch 10] train=4.4434 (res=3.8247, state=0.6186, phys=0.0001) | val=5.2111
+[epoch 11] train=4.2388 (res=3.6535, state=0.5852, phys=0.0001) | val=5.2052
+[epoch 12] train=4.0583 (res=3.5027, state=0.5555, phys=0.0001) | val=5.2056
+[epoch 13] train=3.8685 (res=3.3431, state=0.5253, phys=0.0001) | val=5.2004
+[epoch 14] train=3.6783 (res=3.1833, state=0.4948, phys=0.0001) | val=5.1716
+[epoch 15] train=3.5221 (res=3.0518, state=0.4702, phys=0.0001) | val=5.1643
+[epoch 16] train=3.3702 (res=2.9210, state=0.4491, phys=0.0001) | val=5.1531
+[epoch 17] train=3.2099 (res=2.7850, state=0.4248, phys=0.0001) | val=5.1357
+[epoch 18] train=3.0625 (res=2.6574, state=0.4050, phys=0.0001) | val=5.0921
+[epoch 19] train=2.9242 (res=2.5387, state=0.3854, phys=0.0001) | val=5.0912
+[epoch 20] train=2.7929 (res=2.4251, state=0.3676, phys=0.0001) | val=5.0098
+{"mode": "paper", "noise_scale": 0.01, "noise_std_over_signal_std": 99.19661712646484, "stage1_full_period": {"Sg_r2": 0.9810933470726013, "Load_r2": 0.9759025573730469, "TWS_r2": 0.9795958399772644, "theta_r2_Sg": -1.171628475189209, "theta_r2_mean5": -1.375467586517334, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.3}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9546127915382385, "Load_r2": 0.9803868532180786}, "stage12": {"Sg_r2": 0.9490572214126587, "Load_r2": 0.9858560562133789}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 20, "seconds": 116.0}}
+[iter 001/40] kept=0 r=1.097e-03
+[iter 010/40] kept=0 r=1.104e-03
+[iter 020/40] kept=5 r=1.066e-03
+[iter 030/40] kept=15 r=1.054e-03
+[iter 040/40] kept=25 r=1.018e-03
+[iter 001/40] kept=0 r=1.097e-03
+[iter 010/40] kept=0 r=1.104e-03
+[iter 020/40] kept=5 r=1.066e-03
+[iter 030/40] kept=15 r=1.054e-03
+[iter 040/40] kept=25 r=1.018e-03
+[epoch 01] train=5.8609 (res=5.0089, state=0.8519, phys=0.0004) | val=5.6856
+[epoch 02] train=5.7528 (res=4.9180, state=0.8346, phys=0.0004) | val=5.6544
+[epoch 03] train=5.6432 (res=4.8260, state=0.8170, phys=0.0004) | val=5.6172
+[epoch 04] train=5.4976 (res=4.7043, state=0.7931, phys=0.0004) | val=5.5605
+[epoch 05] train=5.3304 (res=4.5646, state=0.7656, phys=0.0004) | val=5.4973
+[epoch 06] train=5.1438 (res=4.4089, state=0.7347, phys=0.0004) | val=5.4356
+[epoch 07] train=4.9696 (res=4.2634, state=0.7060, phys=0.0004) | val=5.4017
+[epoch 08] train=4.8021 (res=4.1237, state=0.6781, phys=0.0004) | val=5.3093
+[epoch 09] train=4.6140 (res=3.9670, state=0.6468, phys=0.0004) | val=5.2604
+[epoch 10] train=4.4426 (res=3.8239, state=0.6184, phys=0.0004) | val=5.2093
+[epoch 11] train=4.2383 (res=3.6531, state=0.5851, phys=0.0004) | val=5.2030
+[epoch 12] train=4.0584 (res=3.5028, state=0.5554, phys=0.0004) | val=5.2034
+[epoch 13] train=3.8694 (res=3.3438, state=0.5254, phys=0.0004) | val=5.1979
+[epoch 14] train=3.6798 (res=3.1846, state=0.4950, phys=0.0004) | val=5.1679
+[epoch 15] train=3.5242 (res=3.0536, state=0.4704, phys=0.0004) | val=5.1606
+[epoch 16] train=3.3725 (res=2.9229, state=0.4494, phys=0.0004) | val=5.1492
+[epoch 17] train=3.2123 (res=2.7870, state=0.4251, phys=0.0004) | val=5.1320
+[epoch 18] train=3.0650 (res=2.6594, state=0.4053, phys=0.0004) | val=5.0893
+[epoch 19] train=2.9267 (res=2.5406, state=0.3858, phys=0.0004) | val=5.0881
+[epoch 20] train=2.7951 (res=2.4269, state=0.3680, phys=0.0004) | val=5.0058
+{"mode": "paper", "noise_scale": 0.02, "noise_std_over_signal_std": 198.3932342529297, "stage1_full_period": {"Sg_r2": 0.9811331629753113, "Load_r2": 0.9759021401405334, "TWS_r2": 0.9796096682548523, "theta_r2_Sg": -1.1708648204803467, "theta_r2_mean5": -1.375317096710205, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.4}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9548091888427734, "Load_r2": 0.98038649559021}, "stage12": {"Sg_r2": 0.9490700364112854, "Load_r2": 0.9858585000038147}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 20, "seconds": 83.7}}
+[iter 001/40] kept=0 r=3.683e-03
+[iter 010/40] kept=0 r=3.709e-03
+[iter 020/40] kept=5 r=3.579e-03
+[iter 030/40] kept=15 r=3.541e-03
+[iter 040/40] kept=25 r=3.417e-03
+[iter 001/40] kept=0 r=3.683e-03
+[iter 010/40] kept=0 r=3.709e-03
+[iter 020/40] kept=5 r=3.579e-03
+[iter 030/40] kept=15 r=3.541e-03
+[iter 040/40] kept=25 r=3.417e-03
+[epoch 01] train=5.8621 (res=5.0089, state=0.8521, phys=0.0024) | val=5.6865
+[epoch 02] train=5.7540 (res=4.9180, state=0.8348, phys=0.0024) | val=5.6557
+[epoch 03] train=5.6446 (res=4.8262, state=0.8172, phys=0.0024) | val=5.6190
+[epoch 04] train=5.4991 (res=4.7046, state=0.7933, phys=0.0024) | val=5.5627
+[epoch 05] train=5.3321 (res=4.5651, state=0.7659, phys=0.0024) | val=5.4996
+[epoch 06] train=5.1456 (res=4.4095, state=0.7350, phys=0.0024) | val=5.4380
+[epoch 07] train=4.9716 (res=4.2641, state=0.7063, phys=0.0024) | val=5.4043
+[epoch 08] train=4.8042 (res=4.1246, state=0.6784, phys=0.0024) | val=5.3121
+[epoch 09] train=4.6162 (res=3.9680, state=0.6471, phys=0.0024) | val=5.2635
+[epoch 10] train=4.4447 (res=3.8248, state=0.6187, phys=0.0024) | val=5.2125
+[epoch 11] train=4.2400 (res=3.6535, state=0.5853, phys=0.0024) | val=5.2066
+[epoch 12] train=4.0595 (res=3.5027, state=0.5556, phys=0.0024) | val=5.2070
+[epoch 13] train=3.8697 (res=3.3431, state=0.5254, phys=0.0024) | val=5.2018
+[epoch 14] train=3.6795 (res=3.1834, state=0.4949, phys=0.0024) | val=5.1731
+[epoch 15] train=3.5234 (res=3.0519, state=0.4702, phys=0.0024) | val=5.1655
+[epoch 16] train=3.3715 (res=2.9211, state=0.4492, phys=0.0024) | val=5.1544
+[epoch 17] train=3.2112 (res=2.7851, state=0.4249, phys=0.0024) | val=5.1369
+[epoch 18] train=3.0638 (res=2.6574, state=0.4051, phys=0.0024) | val=5.0934
+[epoch 19] train=2.9255 (res=2.5388, state=0.3855, phys=0.0024) | val=5.0923
+[epoch 20] train=2.7941 (res=2.4252, state=0.3677, phys=0.0024) | val=5.0110
+{"mode": "paper", "noise_scale": 0.05, "noise_std_over_signal_std": 495.9830322265625, "stage1_full_period": {"Sg_r2": 0.9810871481895447, "Load_r2": 0.9759026169776917, "TWS_r2": 0.9795942902565002, "theta_r2_Sg": -1.1720290184020996, "theta_r2_mean5": -1.3755486965179444, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.4}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.954595148563385, "Load_r2": 0.9803869128227234}, "stage12": {"Sg_r2": 0.9490653276443481, "Load_r2": 0.9858559370040894}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 20, "seconds": 161.4}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8553 (res=5.0037, state=0.8516, phys=0.0000) | val=5.6862
+[epoch 02] train=5.7441 (res=4.9102, state=0.8338, phys=0.0000) | val=5.6540
+[epoch 03] train=5.6306 (res=4.8150, state=0.8156, phys=0.0000) | val=5.6127
+[epoch 04] train=5.4809 (res=4.6898, state=0.7911, phys=0.0000) | val=5.5524
+[epoch 05] train=5.3106 (res=4.5473, state=0.7633, phys=0.0000) | val=5.4845
+[epoch 06] train=5.1196 (res=4.3878, state=0.7318, phys=0.0000) | val=5.4157
+[epoch 07] train=4.9350 (res=4.2335, state=0.7015, phys=0.0000) | val=5.3644
+[epoch 08] train=4.7524 (res=4.0816, state=0.6708, phys=0.0000) | val=5.2671
+[epoch 09] train=4.5476 (res=3.9112, state=0.6364, phys=0.0000) | val=5.2274
+[epoch 10] train=4.3770 (res=3.7689, state=0.6080, phys=0.0000) | val=5.2055
+[epoch 11] train=4.1852 (res=3.6087, state=0.5765, phys=0.0000) | val=5.2275
+[epoch 12] train=4.0242 (res=3.4737, state=0.5504, phys=0.0000) | val=5.2532
+[epoch 13] train=3.8505 (res=3.3276, state=0.5228, phys=0.0000) | val=5.2624
+[epoch 14] train=3.6771 (res=3.1819, state=0.4951, phys=0.0000) | val=5.2323
+[epoch 15] train=3.5283 (res=3.0569, state=0.4713, phys=0.0000) | val=5.2552
+Early stopping at epoch 15.
+{"mode": "relative", "noise_scale": 0.01, "noise_std_over_signal_std": 0.011489725671708584, "stage1_full_period": {"Sg_r2": 0.9809461236000061, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795479774475098, "theta_r2_Sg": -1.1751594543457031, "theta_r2_mean5": -1.3761674404144286, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.4}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539753198623657, "Load_r2": 0.9803882241249084}, "stage12": {"Sg_r2": 0.9542669057846069, "Load_r2": 0.982523500919342}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 95.1}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8553 (res=5.0037, state=0.8516, phys=0.0000) | val=5.6862
+[epoch 02] train=5.7441 (res=4.9102, state=0.8338, phys=0.0000) | val=5.6540
+[epoch 03] train=5.6306 (res=4.8150, state=0.8156, phys=0.0000) | val=5.6128
+[epoch 04] train=5.4809 (res=4.6898, state=0.7911, phys=0.0000) | val=5.5525
+[epoch 05] train=5.3106 (res=4.5473, state=0.7633, phys=0.0000) | val=5.4845
+[epoch 06] train=5.1197 (res=4.3878, state=0.7319, phys=0.0000) | val=5.4158
+[epoch 07] train=4.9350 (res=4.2335, state=0.7015, phys=0.0000) | val=5.3645
+[epoch 08] train=4.7525 (res=4.0817, state=0.6708, phys=0.0000) | val=5.2672
+[epoch 09] train=4.5477 (res=3.9112, state=0.6364, phys=0.0000) | val=5.2275
+[epoch 10] train=4.3770 (res=3.7689, state=0.6080, phys=0.0000) | val=5.2055
+[epoch 11] train=4.1852 (res=3.6087, state=0.5765, phys=0.0000) | val=5.2276
+[epoch 12] train=4.0241 (res=3.4736, state=0.5504, phys=0.0000) | val=5.2533
+[epoch 13] train=3.8504 (res=3.3276, state=0.5228, phys=0.0000) | val=5.2625
+[epoch 14] train=3.6770 (res=3.1818, state=0.4951, phys=0.0000) | val=5.2325
+[epoch 15] train=3.5282 (res=3.0568, state=0.4713, phys=0.0000) | val=5.2553
+Early stopping at epoch 15.
+{"mode": "relative", "noise_scale": 0.02, "noise_std_over_signal_std": 0.022979451343417168, "stage1_full_period": {"Sg_r2": 0.9809461236000061, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795479774475098, "theta_r2_Sg": -1.175159215927124, "theta_r2_mean5": -1.3761672973632812, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.4}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539753794670105, "Load_r2": 0.9803882241249084}, "stage12": {"Sg_r2": 0.9542654752731323, "Load_r2": 0.982523500919342}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 163.7}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8553 (res=5.0037, state=0.8516, phys=0.0000) | val=5.6862
+[epoch 02] train=5.7441 (res=4.9103, state=0.8338, phys=0.0000) | val=5.6540
+[epoch 03] train=5.6307 (res=4.8151, state=0.8156, phys=0.0000) | val=5.6128
+[epoch 04] train=5.4810 (res=4.6898, state=0.7911, phys=0.0000) | val=5.5526
+[epoch 05] train=5.3107 (res=4.5473, state=0.7633, phys=0.0000) | val=5.4846
+[epoch 06] train=5.1198 (res=4.3879, state=0.7319, phys=0.0000) | val=5.4160
+[epoch 07] train=4.9352 (res=4.2337, state=0.7015, phys=0.0000) | val=5.3648
+[epoch 08] train=4.7526 (res=4.0818, state=0.6708, phys=0.0000) | val=5.2674
+[epoch 09] train=4.5478 (res=3.9114, state=0.6364, phys=0.0000) | val=5.2277
+[epoch 10] train=4.3771 (res=3.7690, state=0.6081, phys=0.0000) | val=5.2057
+[epoch 11] train=4.1852 (res=3.6087, state=0.5765, phys=0.0000) | val=5.2278
+[epoch 12] train=4.0241 (res=3.4736, state=0.5504, phys=0.0000) | val=5.2536
+[epoch 13] train=3.8504 (res=3.3275, state=0.5228, phys=0.0000) | val=5.2628
+[epoch 14] train=3.6769 (res=3.1818, state=0.4951, phys=0.0000) | val=5.2330
+[epoch 15] train=3.5281 (res=3.0567, state=0.4713, phys=0.0000) | val=5.2556
+Early stopping at epoch 15.
+{"mode": "relative", "noise_scale": 0.05, "noise_std_over_signal_std": 0.057448629289865494, "stage1_full_period": {"Sg_r2": 0.9809461832046509, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795480370521545, "theta_r2_Sg": -1.1751575469970703, "theta_r2_mean5": -1.3761669635772704, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.3}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539756178855896, "Load_r2": 0.9803882241249084}, "stage12": {"Sg_r2": 0.9542638659477234, "Load_r2": 0.982524037361145}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 76.2}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8554 (res=5.0038, state=0.8516, phys=0.0000) | val=5.6862
+[epoch 02] train=5.7441 (res=4.9103, state=0.8338, phys=0.0000) | val=5.6540
+[epoch 03] train=5.6308 (res=4.8151, state=0.8156, phys=0.0000) | val=5.6129
+[epoch 04] train=5.4811 (res=4.6899, state=0.7911, phys=0.0000) | val=5.5527
+[epoch 05] train=5.3108 (res=4.5475, state=0.7634, phys=0.0000) | val=5.4849
+[epoch 06] train=5.1199 (res=4.3880, state=0.7319, phys=0.0000) | val=5.4163
+[epoch 07] train=4.9354 (res=4.2338, state=0.7015, phys=0.0000) | val=5.3651
+[epoch 08] train=4.7528 (res=4.0820, state=0.6708, phys=0.0000) | val=5.2677
+[epoch 09] train=4.5480 (res=3.9115, state=0.6365, phys=0.0000) | val=5.2280
+[epoch 10] train=4.3773 (res=3.7691, state=0.6081, phys=0.0000) | val=5.2060
+[epoch 11] train=4.1853 (res=3.6088, state=0.5765, phys=0.0000) | val=5.2281
+[epoch 12] train=4.0241 (res=3.4736, state=0.5504, phys=0.0000) | val=5.2540
+[epoch 13] train=3.8503 (res=3.3275, state=0.5228, phys=0.0000) | val=5.2630
+[epoch 14] train=3.6768 (res=3.1816, state=0.4951, phys=0.0000) | val=5.2335
+[epoch 15] train=3.5279 (res=3.0565, state=0.4713, phys=0.0000) | val=5.2559
+Early stopping at epoch 15.
+{"mode": "relative", "noise_scale": 0.1, "noise_std_over_signal_std": 0.1148972436785698, "stage1_full_period": {"Sg_r2": 0.9809462428092957, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795480370521545, "theta_r2_Sg": -1.175154685974121, "theta_r2_mean5": -1.376166534423828, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.3}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539759755134583, "Load_r2": 0.9803881645202637}, "stage12": {"Sg_r2": 0.9542585611343384, "Load_r2": 0.9825248718261719}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 119.3}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8554 (res=5.0038, state=0.8516, phys=0.0000) | val=5.6862
+[epoch 02] train=5.7442 (res=4.9104, state=0.8338, phys=0.0000) | val=5.6541
+[epoch 03] train=5.6309 (res=4.8152, state=0.8156, phys=0.0000) | val=5.6131
+[epoch 04] train=5.4813 (res=4.6901, state=0.7912, phys=0.0000) | val=5.5531
+[epoch 05] train=5.3111 (res=4.5477, state=0.7634, phys=0.0000) | val=5.4853
+[epoch 06] train=5.1203 (res=4.3883, state=0.7319, phys=0.0000) | val=5.4169
+[epoch 07] train=4.9359 (res=4.2343, state=0.7016, phys=0.0000) | val=5.3659
+[epoch 08] train=4.7534 (res=4.0825, state=0.6709, phys=0.0000) | val=5.2682
+[epoch 09] train=4.5487 (res=3.9121, state=0.6366, phys=0.0000) | val=5.2284
+[epoch 10] train=4.3778 (res=3.7696, state=0.6082, phys=0.0000) | val=5.2064
+[epoch 11] train=4.1856 (res=3.6090, state=0.5765, phys=0.0000) | val=5.2285
+[epoch 12] train=4.0242 (res=3.4737, state=0.5504, phys=0.0000) | val=5.2546
+[epoch 13] train=3.8503 (res=3.3275, state=0.5228, phys=0.0000) | val=5.2634
+[epoch 14] train=3.6767 (res=3.1816, state=0.4951, phys=0.0000) | val=5.2344
+[epoch 15] train=3.5277 (res=3.0564, state=0.4713, phys=0.0000) | val=5.2563
+Early stopping at epoch 15.
+{"mode": "relative", "noise_scale": 0.2, "noise_std_over_signal_std": 0.2297944873571396, "stage1_full_period": {"Sg_r2": 0.98094642162323, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795480966567993, "theta_r2_Sg": -1.1751494407653809, "theta_r2_mean5": -1.3761657238006593, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.4}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539767503738403, "Load_r2": 0.9803881645202637}, "stage12": {"Sg_r2": 0.9542521834373474, "Load_r2": 0.9825258255004883}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 77.4}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8556 (res=5.0040, state=0.8516, phys=0.0000) | val=5.6862
+[epoch 02] train=5.7445 (res=4.9106, state=0.8339, phys=0.0000) | val=5.6542
+[epoch 03] train=5.6313 (res=4.8156, state=0.8157, phys=0.0000) | val=5.6135
+[epoch 04] train=5.4819 (res=4.6906, state=0.7913, phys=0.0000) | val=5.5539
+[epoch 05] train=5.3119 (res=4.5483, state=0.7635, phys=0.0000) | val=5.4865
+[epoch 06] train=5.1212 (res=4.3891, state=0.7321, phys=0.0000) | val=5.4184
+[epoch 07] train=4.9371 (res=4.2353, state=0.7018, phys=0.0000) | val=5.3678
+[epoch 08] train=4.7549 (res=4.0837, state=0.6712, phys=0.0000) | val=5.2695
+[epoch 09] train=4.5502 (res=3.9133, state=0.6368, phys=0.0000) | val=5.2293
+[epoch 10] train=4.3789 (res=3.7705, state=0.6083, phys=0.0000) | val=5.2070
+[epoch 11] train=4.1861 (res=3.6094, state=0.5766, phys=0.0000) | val=5.2291
+[epoch 12] train=4.0242 (res=3.4737, state=0.5504, phys=0.0000) | val=5.2553
+[epoch 13] train=3.8499 (res=3.3271, state=0.5227, phys=0.0000) | val=5.2635
+[epoch 14] train=3.6759 (res=3.1809, state=0.4949, phys=0.0000) | val=5.2360
+[epoch 15] train=3.5267 (res=3.0555, state=0.4711, phys=0.0000) | val=5.2565
+Early stopping at epoch 15.
+{"mode": "relative", "noise_scale": 0.5, "noise_std_over_signal_std": 0.574486255645752, "stage1_full_period": {"Sg_r2": 0.9809470176696777, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795482754707336, "theta_r2_Sg": -1.175133466720581, "theta_r2_mean5": -1.3761623859405518, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.4}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539790153503418, "Load_r2": 0.9803881645202637}, "stage12": {"Sg_r2": 0.9542313814163208, "Load_r2": 0.9825311303138733}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 71.2}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8559 (res=5.0042, state=0.8517, phys=0.0000) | val=5.6862
+[epoch 02] train=5.7449 (res=4.9110, state=0.8340, phys=0.0000) | val=5.6545
+[epoch 03] train=5.6320 (res=4.8162, state=0.8158, phys=0.0000) | val=5.6143
+[epoch 04] train=5.4829 (res=4.6914, state=0.7914, phys=0.0000) | val=5.5553
+[epoch 05] train=5.3131 (res=4.5494, state=0.7637, phys=0.0000) | val=5.4884
+[epoch 06] train=5.1227 (res=4.3904, state=0.7323, phys=0.0000) | val=5.4209
+[epoch 07] train=4.9394 (res=4.2372, state=0.7021, phys=0.0000) | val=5.3710
+[epoch 08] train=4.7577 (res=4.0860, state=0.6716, phys=0.0000) | val=5.2716
+[epoch 09] train=4.5531 (res=3.9157, state=0.6373, phys=0.0000) | val=5.2302
+[epoch 10] train=4.3811 (res=3.7724, state=0.6087, phys=0.0000) | val=5.2072
+[epoch 11] train=4.1871 (res=3.6104, state=0.5768, phys=0.0000) | val=5.2289
+[epoch 12] train=4.0243 (res=3.4739, state=0.5504, phys=0.0000) | val=5.2553
+[epoch 13] train=3.8495 (res=3.3268, state=0.5227, phys=0.0000) | val=5.2623
+[epoch 14] train=3.6748 (res=3.1800, state=0.4947, phys=0.0000) | val=5.2364
+[epoch 15] train=3.5254 (res=3.0544, state=0.4709, phys=0.0000) | val=5.2542
+Early stopping at epoch 15.
+{"mode": "relative", "noise_scale": 1.0, "noise_std_over_signal_std": 1.148972511291504, "stage1_full_period": {"Sg_r2": 0.9809479117393494, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795485734939575, "theta_r2_Sg": -1.1751067638397217, "theta_r2_mean5": -1.3761572360992431, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.3}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539827704429626, "Load_r2": 0.9803881645202637}, "stage12": {"Sg_r2": 0.9541976451873779, "Load_r2": 0.982541024684906}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 49.0}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8553 (res=5.0037, state=0.8516, phys=0.0000) | val=5.6862
+[epoch 02] train=5.7441 (res=4.9103, state=0.8338, phys=0.0000) | val=5.6540
+[epoch 03] train=5.6307 (res=4.8151, state=0.8156, phys=0.0000) | val=5.6128
+[epoch 04] train=5.4809 (res=4.6898, state=0.7911, phys=0.0000) | val=5.5526
+[epoch 05] train=5.3107 (res=4.5473, state=0.7633, phys=0.0000) | val=5.4846
+[epoch 06] train=5.1198 (res=4.3879, state=0.7319, phys=0.0000) | val=5.4160
+[epoch 07] train=4.9352 (res=4.2337, state=0.7015, phys=0.0000) | val=5.3648
+[epoch 08] train=4.7527 (res=4.0819, state=0.6708, phys=0.0000) | val=5.2674
+[epoch 09] train=4.5479 (res=3.9115, state=0.6365, phys=0.0000) | val=5.2276
+[epoch 10] train=4.3772 (res=3.7691, state=0.6081, phys=0.0000) | val=5.2055
+[epoch 11] train=4.1853 (res=3.6088, state=0.5765, phys=0.0000) | val=5.2276
+[epoch 12] train=4.0242 (res=3.4737, state=0.5505, phys=0.0000) | val=5.2533
+[epoch 13] train=3.8505 (res=3.3276, state=0.5228, phys=0.0000) | val=5.2624
+[epoch 14] train=3.6770 (res=3.1819, state=0.4951, phys=0.0000) | val=5.2325
+[epoch 15] train=3.5282 (res=3.0568, state=0.4713, phys=0.0000) | val=5.2550
+Early stopping at epoch 15.
+{"mode": "relcorr15", "noise_scale": 0.05, "noise_std_over_signal_std": 0.05804584547877312, "stage1_full_period": {"Sg_r2": 0.9809461236000061, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795479774475098, "theta_r2_Sg": -1.175159215927124, "theta_r2_mean5": -1.3761674404144286, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.4}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539753794670105, "Load_r2": 0.9803882241249084}, "stage12": {"Sg_r2": 0.9542587399482727, "Load_r2": 0.9825227856636047}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 93.8}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8556 (res=5.0040, state=0.8516, phys=0.0000) | val=5.6865
+[epoch 02] train=5.7445 (res=4.9106, state=0.8339, phys=0.0000) | val=5.6545
+[epoch 03] train=5.6312 (res=4.8155, state=0.8157, phys=0.0000) | val=5.6138
+[epoch 04] train=5.4817 (res=4.6905, state=0.7912, phys=0.0000) | val=5.5540
+[epoch 05] train=5.3117 (res=4.5482, state=0.7635, phys=0.0000) | val=5.4866
+[epoch 06] train=5.1212 (res=4.3891, state=0.7321, phys=0.0000) | val=5.4187
+[epoch 07] train=4.9375 (res=4.2356, state=0.7019, phys=0.0000) | val=5.3685
+[epoch 08] train=4.7556 (res=4.0843, state=0.6713, phys=0.0000) | val=5.2703
+[epoch 09] train=4.5510 (res=3.9140, state=0.6370, phys=0.0000) | val=5.2294
+[epoch 10] train=4.3795 (res=3.7710, state=0.6085, phys=0.0000) | val=5.2064
+[epoch 11] train=4.1866 (res=3.6098, state=0.5767, phys=0.0000) | val=5.2289
+[epoch 12] train=4.0246 (res=3.4740, state=0.5505, phys=0.0000) | val=5.2546
+[epoch 13] train=3.8504 (res=3.3275, state=0.5228, phys=0.0000) | val=5.2620
+[epoch 14] train=3.6763 (res=3.1812, state=0.4950, phys=0.0000) | val=5.2333
+[epoch 15] train=3.5270 (res=3.0558, state=0.4711, phys=0.0000) | val=5.2523
+Early stopping at epoch 15.
+{"mode": "relcorr15", "noise_scale": 0.5, "noise_std_over_signal_std": 0.5804584622383118, "stage1_full_period": {"Sg_r2": 0.9809466600418091, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795481562614441, "theta_r2_Sg": -1.1751515865325928, "theta_r2_mean5": -1.3761662006378175, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.3}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539768099784851, "Load_r2": 0.9803881645202637}, "stage12": {"Sg_r2": 0.9541915655136108, "Load_r2": 0.9825210571289062}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 124.2}}
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[iter 001/40] kept=0 r=6.042e-04
+[iter 010/40] kept=0 r=6.083e-04
+[iter 020/40] kept=5 r=5.870e-04
+[iter 030/40] kept=15 r=5.808e-04
+[iter 040/40] kept=25 r=5.605e-04
+[epoch 01] train=5.8559 (res=5.0042, state=0.8517, phys=0.0000) | val=5.6868
+[epoch 02] train=5.7449 (res=4.9109, state=0.8339, phys=0.0000) | val=5.6551
+[epoch 03] train=5.6319 (res=4.8161, state=0.8158, phys=0.0000) | val=5.6149
+[epoch 04] train=5.4825 (res=4.6912, state=0.7914, phys=0.0000) | val=5.5558
+[epoch 05] train=5.3127 (res=4.5491, state=0.7636, phys=0.0000) | val=5.4891
+[epoch 06] train=5.1228 (res=4.3905, state=0.7323, phys=0.0000) | val=5.4219
+[epoch 07] train=4.9400 (res=4.2377, state=0.7022, phys=0.0000) | val=5.3729
+[epoch 08] train=4.7588 (res=4.0870, state=0.6718, phys=0.0000) | val=5.2741
+[epoch 09] train=4.5544 (res=3.9168, state=0.6375, phys=0.0000) | val=5.2319
+[epoch 10] train=4.3821 (res=3.7732, state=0.6089, phys=0.0000) | val=5.2075
+[epoch 11] train=4.1880 (res=3.6110, state=0.5769, phys=0.0000) | val=5.2300
+[epoch 12] train=4.0250 (res=3.4744, state=0.5505, phys=0.0000) | val=5.2555
+[epoch 13] train=3.8501 (res=3.3273, state=0.5228, phys=0.0000) | val=5.2612
+[epoch 14] train=3.6754 (res=3.1805, state=0.4949, phys=0.0000) | val=5.2336
+[epoch 15] train=3.5257 (res=3.0547, state=0.4709, phys=0.0000) | val=5.2488
+Early stopping at epoch 15.
+{"mode": "relcorr15", "noise_scale": 1.0, "noise_std_over_signal_std": 1.1609169244766235, "stage1_full_period": {"Sg_r2": 0.9809472560882568, "Load_r2": 0.9759039282798767, "TWS_r2": 0.9795482754707336, "theta_r2_Sg": -1.1751430034637451, "theta_r2_mean5": -1.3761647701263429, "baseline_theta1": {"Sg": 0.9954157471656799, "Load": 0.9895474910736084}, "seconds": 9.4}, "heldout_test_windows": {"n_samples": {"train": 49, "val": 15, "test": 12}, "stage1": {"Sg_r2": 0.9539783596992493, "Load_r2": 0.9803881645202637}, "stage12": {"Sg_r2": 0.9541251063346863, "Load_r2": 0.9825233817100525}, "baseline_theta1": {"Sg": 0.9745869040489197, "Load": 0.9946241974830627, "test_end_times": [21, 22, 23], "n_test_samples": 12}, "epochs_run": 15, "seconds": 157.3}}

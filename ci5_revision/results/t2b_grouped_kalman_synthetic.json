@@ -1,0 +1,295 @@
+{
+  "what": "T2b synthetic test of the grouped regional Kalman estimator (unchanged code and settings)",
+  "settings": {
+    "ks": [
+      0.1,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "n_seeds": 10,
+    "c_S_truth": 0.00334,
+    "demean_streams": false,
+    "grace_missing_months": [
+      "2017-02",
+      "2017-07",
+      "2017-08",
+      "2017-09",
+      "2017-10",
+      "2017-11",
+      "2017-12",
+      "2018-01",
+      "2018-02",
+      "2018-03",
+      "2018-04",
+      "2018-05",
+      "2018-08",
+      "2018-09"
+    ],
+    "n_dates": 362,
+    "n_smap_dates": 254,
+    "estimator": {
+      "state_persistence": 0.98,
+      "q_scale": 0.02,
+      "p0_scale": 0.25,
+      "theta0": 1.0,
+      "r_insar": 0.15,
+      "r_grace": 0.25,
+      "r_smap": 0.3,
+      "ridge_eps": 1e-06
+    }
+  },
+  "checks": {
+    "z_state_sum_vs_saved_grace_prior_maxabs": 1.4210854715202004e-14,
+    "z_def_sum_vs_saved_insar_prior_maxrel": 5.292776500831364e-15,
+    "real_rerun_theta_maxabs_diff": 8.626432901337466e-14,
+    "real_rerun_smap_slope": 0.0033424517871901856,
+    "saved_smap_slope": 0.003342451787190187,
+    "saved_grace_missing_months_linear_maxabs_mm": 2.842170943040401e-14
+  },
+  "clean_stream_sd": {
+    "InSAR": 0.00037001828547004415,
+    "GRACE": 34.85942449541508,
+    "SMAP": 0.041822301216464304
+  },
+  "clean_stream_mean_over_sd": {
+    "InSAR": -0.007551551741254426,
+    "GRACE": -0.035871003201849744,
+    "SMAP": 0.1894693321919766
+  },
+  "truth_theta_mean": {
+    "Shallow": 1.0800730694891154,
+    "Deep": 1.5603063035339764,
+    "GW": 0.01569049813625294
+  },
+  "theta1_baseline_r2": {
+    "Shallow": 0.7435832756687837,
+    "Deep": 0.4957929800375177,
+    "GW": -275.0218337753261
+  },
+  "oracle_constant_theta": {
+    "Shallow": {
+      "theta": 0.9118001104490184,
+      "r2": 0.7508490124586682
+    },
+    "Deep": {
+      "theta": 1.4085006783908929,
+      "r2": 0.5413273814696268
+    },
+    "GW": {
+      "theta": 0.012089461654467788,
+      "r2": 0.04113442666299172
+    }
+  },
+  "posterior_r2_by_k": {
+    "0.1": {
+      "Shallow": {
+        "mean": 0.9849397679344515,
+        "sd": 0.00045333438682117617,
+        "theta_r2_mean": 0.9537688919998167,
+        "corr_mean": 0.9928389782626696
+      },
+      "Deep": {
+        "mean": 0.8181638335803099,
+        "sd": 0.003883544530133233,
+        "theta_r2_mean": 0.40259509834049184,
+        "corr_mean": 0.9209789726135261
+      },
+      "GW": {
+        "mean": 0.9973752303300687,
+        "sd": 7.421721613030172e-05,
+        "theta_r2_mean": 0.9225309046453367,
+        "corr_mean": 0.9987118467835444
+      },
+      "smap_slope_refit_mean": 0.0030437750928676557
+    },
+    "0.5": {
+      "Shallow": {
+        "mean": 0.9800101987458685,
+        "sd": 0.004219009886673094,
+        "theta_r2_mean": 0.9405435615624806,
+        "corr_mean": 0.9904060975126807
+      },
+      "Deep": {
+        "mean": 0.8128516074742549,
+        "sd": 0.029911870291011333,
+        "theta_r2_mean": 0.3750232008849557,
+        "corr_mean": 0.916833180597018
+      },
+      "GW": {
+        "mean": 0.9926585749473894,
+        "sd": 0.0006172109885295285,
+        "theta_r2_mean": 0.9149111910335076,
+        "corr_mean": 0.9963328982131262
+      },
+      "smap_slope_refit_mean": 0.0030389792955647778
+    },
+    "1.0": {
+      "Shallow": {
+        "mean": 0.9704338884339233,
+        "sd": 0.004504262742390159,
+        "theta_r2_mean": 0.8960880195304817,
+        "corr_mean": 0.9856309053387509
+      },
+      "Deep": {
+        "mean": 0.7916117256074013,
+        "sd": 0.04598880941837882,
+        "theta_r2_mean": 0.321050188391991,
+        "corr_mean": 0.9042304904755545
+      },
+      "GW": {
+        "mean": 0.9772111635867035,
+        "sd": 0.002149925082499625,
+        "theta_r2_mean": 0.9002421098305741,
+        "corr_mean": 0.9886682780997458
+      },
+      "smap_slope_refit_mean": 0.003084652179778305
+    },
+    "2.0": {
+      "Shallow": {
+        "mean": 0.9407193536979321,
+        "sd": 0.009559906609750651,
+        "theta_r2_mean": 0.7853222156608284,
+        "corr_mean": 0.9726570712137785
+      },
+      "Deep": {
+        "mean": 0.808553368778411,
+        "sd": 0.08307280831801661,
+        "theta_r2_mean": 0.3188649578183045,
+        "corr_mean": 0.9085955622136478
+      },
+      "GW": {
+        "mean": 0.9177103675088759,
+        "sd": 0.005777693070380017,
+        "theta_r2_mean": 0.8468038941882314,
+        "corr_mean": 0.960766126416033
+      },
+      "smap_slope_refit_mean": 0.0030318321316246183
+    },
+    "4.0": {
+      "Shallow": {
+        "mean": 0.8478791981196835,
+        "sd": 0.042710220399180925,
+        "theta_r2_mean": 0.4551791222315057,
+        "corr_mean": 0.9344916997785202
+      },
+      "Deep": {
+        "mean": 0.5087181578140971,
+        "sd": 0.252327146488749,
+        "theta_r2_mean": -0.6873606328230666,
+        "corr_mean": 0.7395012411023271
+      },
+      "GW": {
+        "mean": 0.6595876658916229,
+        "sd": 0.02571806670214047,
+        "theta_r2_mean": 0.6307825668455862,
+        "corr_mean": 0.8610696627682641
+      },
+      "smap_slope_refit_mean": 0.003194421748716566
+    }
+  },
+  "sanity2_changes_with_k": true,
+  "sanity3_normalised_variances": {
+    "0.1": {
+      "InSAR": {
+        "assumed_R": 0.0225,
+        "injected_noise_var": 0.00020759602503625822,
+        "signal_var": 1.0023751272324433,
+        "theta1_prediction_var": 282.41045870672036
+      },
+      "GRACE": {
+        "assumed_R": 0.0625,
+        "injected_noise_var": 0.0006734941410273769,
+        "signal_var": 1.0118641641159445,
+        "theta1_prediction_var": 2.147328943540691
+      },
+      "SMAP": {
+        "assumed_R": 0.09,
+        "injected_noise_var": 0.0008640501768298636,
+        "signal_var": 0.9904421875722159,
+        "theta1_prediction_var": 0.7727278101760997
+      }
+    },
+    "0.5": {
+      "InSAR": {
+        "assumed_R": 0.0225,
+        "injected_noise_var": 0.005179422724107687,
+        "signal_var": 0.9974886011740383,
+        "theta1_prediction_var": 281.0337225645869
+      },
+      "GRACE": {
+        "assumed_R": 0.0625,
+        "injected_noise_var": 0.011094093373629087,
+        "signal_var": 0.9547521008109491,
+        "theta1_prediction_var": 2.026128498946141
+      },
+      "SMAP": {
+        "assumed_R": 0.09,
+        "injected_noise_var": 0.02132105407764445,
+        "signal_var": 0.967199078150142,
+        "theta1_prediction_var": 0.7620386175769166
+      }
+    },
+    "1.0": {
+      "InSAR": {
+        "assumed_R": 0.0225,
+        "injected_noise_var": 0.020819583826537567,
+        "signal_var": 0.9722135038235744,
+        "theta1_prediction_var": 273.912684100365
+      },
+      "GRACE": {
+        "assumed_R": 0.0625,
+        "injected_noise_var": 0.05629247827023674,
+        "signal_var": 0.9070088980905692,
+        "theta1_prediction_var": 1.9248101948747904
+      },
+      "SMAP": {
+        "assumed_R": 0.09,
+        "injected_noise_var": 0.09173828172398059,
+        "signal_var": 0.8697907442896531,
+        "theta1_prediction_var": 0.7141405582247737
+      }
+    },
+    "2.0": {
+      "InSAR": {
+        "assumed_R": 0.0225,
+        "injected_noise_var": 0.09090022436859375,
+        "signal_var": 0.9502256810352121,
+        "theta1_prediction_var": 267.71780660298725
+      },
+      "GRACE": {
+        "assumed_R": 0.0625,
+        "injected_noise_var": 0.20337411478085854,
+        "signal_var": 0.8149293914110477,
+        "theta1_prediction_var": 1.7294035416777824
+      },
+      "SMAP": {
+        "assumed_R": 0.09,
+        "injected_noise_var": 0.2863228813196974,
+        "signal_var": 0.7360213119136838,
+        "theta1_prediction_var": 0.5806039983935338
+      }
+    },
+    "4.0": {
+      "InSAR": {
+        "assumed_R": 0.0225,
+        "injected_noise_var": 0.3142172552065605,
+        "signal_var": 0.7447888845702464,
+        "theta1_prediction_var": 209.83777910759602
+      },
+      "GRACE": {
+        "assumed_R": 0.0625,
+        "injected_noise_var": 0.7835222108606756,
+        "signal_var": 0.7211419761280868,
+        "theta1_prediction_var": 1.530372447862016
+      },
+      "SMAP": {
+        "assumed_R": 0.09,
+        "injected_noise_var": 0.5569109143224314,
+        "signal_var": 0.4128191633677637,
+        "theta1_prediction_var": 0.3136994164602169
+      }
+    }
+  }
+}

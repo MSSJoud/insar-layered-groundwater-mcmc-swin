@@ -1,0 +1,37 @@
+{
+  "insar_operator_slope_per_unit_storage": {
+    "Shallow": 3.899325457967954e-09,
+    "Deep": 3.899325519436248e-09,
+    "GW": 0.0002251535240708074
+  },
+  "real (GRACE monthly, SMAP 254 dates, real r)": {
+    "Shallow": 0.985,
+    "Deep": 0.819,
+    "GW": 0.998
+  },
+  "GRACE instantaneous": {
+    "Shallow": 0.984,
+    "Deep": 0.975,
+    "GW": 0.998
+  },
+  "SMAP on all dates": {
+    "Shallow": 0.991,
+    "Deep": 0.816,
+    "GW": 0.998
+  },
+  "GRACE instantaneous + SMAP all dates": {
+    "Shallow": 0.989,
+    "Deep": 0.976,
+    "GW": 0.998
+  },
+  "filter r/10": {
+    "Shallow": 0.872,
+    "Deep": 0.774,
+    "GW": 1.0
+  },
+  "GRACE instantaneous + SMAP all dates + filter r/10": {
+    "Shallow": 0.991,
+    "Deep": 0.999,
+    "GW": 1.0
+  }
+}

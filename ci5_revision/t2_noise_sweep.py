@@ -4,9 +4,8 @@
 Runs the ORIGINAL functions, unchanged:
   insar_mcmc.stage1_pure_mcmc.run_synthetic_stage1      (Stage 1, Gibbs/FFBS MCMC)
   insar_mcmc.stage2_synthetic_residual.run_stage2        (Stage 1 + Swin3D residual)
-(``strato-backup/insar_mcmc`` is byte-identical to this repo's ``scripts/``; it is
-used because it also provides the ``punjab.punjab_inversion`` package that both
-scripts import and that is not in this repo.)
+(imported from this repo: ``insar_mcmc`` is an alias for ``scripts/``, and the
+``punjab.punjab_inversion`` package both scripts import is in ``punjab/``.)
 
 Settings of the paper's clean benchmark (summary in
 strato-backup/insar_mcmc/outputs_stage1_pure): seed 42, 24 time steps, 12x12
@@ -41,8 +40,8 @@ from pathlib import Path
 
 import numpy as np
 
-BACKUP = "/lustre/projects/1049/AID/strato-backup"
-sys.path.insert(0, BACKUP)
+REPO = str(Path(__file__).resolve().parents[1])
+sys.path.insert(0, REPO)
 
 import insar_mcmc.stage1_pure_mcmc as s1  # noqa: E402
 import insar_mcmc.stage2_synthetic_residual as s2  # noqa: E402

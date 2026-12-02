@@ -73,7 +73,12 @@ scripts/       Core workflow and figure-generation scripts
 notebooks/     Analysis and presentation notebooks
 paper_figures/ Exported figures and figure/table captions
 summaries/     Lightweight summary outputs used by the paper
+ci5_revision/  Extra computations for the revised letter (synthetic test of the grouped Kalman estimator, well checks)
+punjab/        Helper package (physics, metrics, Swin3D models, GRACE alignment) imported by some scripts
+insar_mcmc/    Import alias for scripts/ (the scripts were developed in a folder of that name)
 ```
+
+Run scripts from the repository root, e.g. `python scripts/stage1_pure_mcmc.py --help`; they add the root to the import path themselves.
 
 ## Recommended entry points
 

@@ -21,6 +21,7 @@ the submitted functions with a different input.
 | T2b | `t2b_grouped_kalman_synthetic.py` | Synthetic test of the grouped regional Kalman estimator (unchanged code and settings): truth = real smoothed theta x W3RA, synthetic InSAR/GRACE/SMAP with the real operators, dates and gaps, noise k x r x std(signal), 10 seeds per k; checks that the rebuilt operators reproduce the real run (`--demean` also removes the stream means, as for the real data) |
 | T2b | `t2b_deep_diagnostic.py` | Noise-free runs that show why DeepLoad stays below 1 at low noise (GRACE is monthly; InSAR sees ShallowLoad and DeepLoad through the same kernel) |
 | T8 | `t8_groundwater_scale.py` | Groundwater scaling of the regional run: checks on the saved run (theta, std ratios, correlations, GRACE variance shares), response scale beta for the groundwater deformation predictor (least squares on the prior, std ratio, filter likelihood), reruns of the unchanged filter with each beta, monthly network-mean well proxy, and two synthetic cases with a known beta |
+| T8e | `t8e_deramp_consistent_operator.py` | Applies MintPy's reference + quadratic-with-offset deramp (as used for the submitted InSAR cube) to the model's predicted deformation fields, rebuilds the regional InSAR predictor and reruns the unchanged filter; earlier run's reference point and every candidate reference cell; tile-level effect |
 | T3-D | `t3d_deseasonalized_approx.py` | Approximate deseasonalized well correlation from the saved best-lag matched pairs |
 
 Results (small JSON/CSV) are in `results/`.
